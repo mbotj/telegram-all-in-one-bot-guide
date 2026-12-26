@@ -22,6 +22,12 @@
 
 [查看首次配置和排查步骤](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/guides/telegram-all-in-one-bot.md)
 
+## 全能机器人客服交班前要核对什么？
+
+交班人标出最后一条已答复消息、客户仍在等的事项和下次跟进时间。接班人用自己的授权账号打开对应会话，确认能看到记录后再接手。不要把管理密钥写进排班表。
+
+[给客服开通接待权限](https://krgbot.com/bots/support/guide#support-routing) · [查找对应会话](https://krgbot.com/bots/support/guide#support-conversations) · [下载全能客服排班表](https://github.com/mbotj/krg-bot-support-roster)
+
 ## 功能介绍
 
 - 客户私聊接待：接收客户发来的咨询，在关联客服群或网页收件箱跟进与回复。
