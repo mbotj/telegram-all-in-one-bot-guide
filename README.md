@@ -6,6 +6,8 @@
 
 [产品官网](https://krgbot.com/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
 
+[复制客服回复、跨班交接单和频道维护通知](https://github.com/mbotj/krgbot-telegram-group-templates/blob/main/team.md)
+
 ## 管理员登录后找不到工作模块
 
 1. 所有者私聊机器人发送 `/admin`，先看当前实例是否已经启用需要的模块。
