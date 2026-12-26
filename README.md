@@ -1,10 +1,16 @@
-# Telegram 全能机器人 · 操作指南
+# Telegram 全能机器人 · 客服、群记账与频道运营怎么分工
 
 **简体中文** · [English](languages/en.md) · [العربية](languages/ar.md) · [Español](languages/es.md) · [Français](languages/fr.md) · [हिन्दी](languages/hi.md) · [Bahasa Indonesia](languages/id.md) · [日本語](languages/ja.md) · [한국어](languages/ko.md) · [Português](languages/pt.md) · [Русский](languages/ru.md) · [ไทย](languages/th.md) · [Türkçe](languages/tr.md) · [Tiếng Việt](languages/vi.md) · [繁體中文（香港）](languages/zh-HK.md) · [繁體中文（台灣）](languages/zh-TW.md)
 
 将客户服务、团队记账、免费抽奖、频道与运营工具集中在一个机器人中，通过 Telegram 和专属 Web 工作台管理日常业务；各模块按实际启用状态与成员权限使用。
 
 [产品官网](https://krgbot.com/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
+
+## 管理员登录后找不到工作模块
+
+1. 所有者私聊机器人发送 `/admin`，先看当前实例是否已经启用需要的模块。
+2. 按岗位核对授权范围。客服只需处理咨询时，先确认收件箱权限。频道编辑还要核对绑定的目标频道。
+3. 让成员重新打开工作台，检查需要的菜单。频道只演练到预览，避免把测试内容发给订阅者。
 
 ## 客服和记账人员怎样分工？
 
