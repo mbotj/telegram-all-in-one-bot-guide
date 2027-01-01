@@ -4,7 +4,7 @@
 
 支援、簿記、無料抽選、チャンネル、および操作を Telegram とウェブ上の一つのボットで管理します。アクセスは有効化されたモジュールとメンバーの権限に依存します。
 
-[製品ページ](https://krgbot.com/intl/ja/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_ja) · [@KRGBOT](https://t.me/KRGBOT) · [ボット一覧](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ja.md)
+[製品ページ](https://krgbot.com/intl/ja/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_ja) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [ボット一覧](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ja.md)
 
 ## 主な機能
 

@@ -4,7 +4,7 @@
 
 Manage support, bookkeeping, free prize draws, channels and operations in one bot on Telegram and the web. Access depends on enabled modules and member permissions.
 
-[Product page](https://krgbot.com/intl/en/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_en) · [@KRGBOT](https://t.me/KRGBOT) · [All bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.en.md)
+[Product page](https://krgbot.com/intl/en/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_en) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [All bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.en.md)
 
 ## Features
 

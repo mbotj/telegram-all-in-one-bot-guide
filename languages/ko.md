@@ -4,7 +4,7 @@
 
 지원을 관리, 회계, 무료 상금 추첨, Telegram과 웹에 하나의 봇에서 채널과 운영. 액세스는 활성화된 모듈과 구성원 권한에 따라 달라집니다.
 
-[제품 페이지](https://krgbot.com/intl/ko/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_ko) · [@KRGBOT](https://t.me/KRGBOT) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
+[제품 페이지](https://krgbot.com/intl/ko/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_ko) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
 
 ## 주요 기능
 

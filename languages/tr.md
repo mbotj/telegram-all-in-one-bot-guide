@@ -4,7 +4,7 @@
 
 Telegram ve web üzerinde tek bir botta destek, muhasebe, ücretsiz ödül çekilişleri, kanalları ve operasyonları yönetin. Erişim, etkinleştirilmiş modüller ve üye izinlerine bağlıdır.
 
-[Ürün sayfası](https://krgbot.com/intl/tr/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_tr) · [@KRGBOT](https://t.me/KRGBOT) · [Tüm botlar](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/tr.md)
+[Ürün sayfası](https://krgbot.com/intl/tr/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_tr) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tüm botlar](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/tr.md)
 
 ## Özellikler
 

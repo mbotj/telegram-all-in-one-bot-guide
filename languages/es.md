@@ -4,7 +4,7 @@
 
 Gestiona el soporte, la contabilidad, los sorteos gratuitos, los canales y las operaciones en un bot en Telegram y en la web. El acceso depende de los módulos habilitados y los permisos de los miembros.
 
-[Página del producto](https://krgbot.com/intl/es/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_es) · [@KRGBOT](https://t.me/KRGBOT) · [Todos los bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/es.md)
+[Página del producto](https://krgbot.com/intl/es/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_es) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Todos los bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/es.md)
 
 ## Funciones
 

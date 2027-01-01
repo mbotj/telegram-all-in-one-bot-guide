@@ -4,7 +4,7 @@
 
 إدارة الدعم، وحفظ الدفاتر، وتسديد الجوائز المجانية، والقنوات والعمليات في بوت واحد على Telegram والشبكة. ويتوقف الوصول على الوحدات المعمول بها وعلى تصاريح الأعضاء.
 
-[صفحة المنتج](https://krgbot.com/intl/ar/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_ar) · [@KRGBOT](https://t.me/KRGBOT) · [جميع البوتات](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ar.md)
+[صفحة المنتج](https://krgbot.com/intl/ar/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_ar) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [جميع البوتات](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ar.md)
 
 ## الميزات
 

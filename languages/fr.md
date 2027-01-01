@@ -4,7 +4,7 @@
 
 Gérez le support, la comptabilité, les tirages au sort gratuits, les canaux et les opérations dans un seul bot sur Telegram et le web. L'accès dépend des modules activés et des autorisations des membres.
 
-[Page du produit](https://krgbot.com/intl/fr/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_fr) · [@KRGBOT](https://t.me/KRGBOT) · [Tous les bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/fr.md)
+[Page du produit](https://krgbot.com/intl/fr/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_fr) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tous les bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/fr.md)
 
 ## Fonctionnalités
 

@@ -4,7 +4,7 @@
 
 Управление поддержкой, бухгалтерия, бесплатные розыгрыши призов, каналы и операции в одном бот на Telegram и веб. Доступ зависит от включенных модулей и разрешений членов.
 
-[Страница продукта](https://krgbot.com/intl/ru/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_ru) · [@KRGBOT](https://t.me/KRGBOT) · [Все боты](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ru.md)
+[Страница продукта](https://krgbot.com/intl/ru/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_ru) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Все боты](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ru.md)
 
 ## Возможности
 

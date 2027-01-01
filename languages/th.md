@@ -4,7 +4,7 @@
 
 จัดการการสนับสนุน บัญชี การประกวดฟรี ช่องทางและการปฏิบัติการ ในบอตหนึ่งบน Telegram และเวบ การเข้าถึงขึ้นอยู่กับการเปิดใช้งานโมดูลและสิทธิ์ของสมาชิก
 
-[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_th) · [@KRGBOT](https://t.me/KRGBOT) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
+[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_th) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
 
 ## ฟีเจอร์
 

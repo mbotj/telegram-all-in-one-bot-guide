@@ -4,7 +4,7 @@
 
 将客户服务、团队记账、免费抽奖、频道与运营工具集中在一个机器人中，通过 Telegram 和专属 Web 工作台管理日常业务；各模块按实际启用状态与成员权限使用。
 
-[产品官网](https://krgbot.com/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
+[产品官网](https://krgbot.com/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_zh-CN) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
 
 **怎样让同事接手咨询？** [在线查看客服分工与权限](https://krgbot.com/bots/support/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_field_guide&utm_content=all-in-one#support-routing) · [下载速查手册，见第 4 页](https://github.com/mbotj/krgbot-telegram-bot-guides/releases/download/quickstart-zh-v1.0/KRG-BOT-Telegram-Quickstart-ZH.pdf)
 

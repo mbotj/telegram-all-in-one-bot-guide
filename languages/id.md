@@ -4,7 +4,7 @@
 
 Manajemen dukungan, pembukuan, undian hadiah gratis, saluran dan operasi dalam satu bot di Telegram dan web. Akses tergantung pada modul yang diaktifkan dan izin anggota.
 
-[Halaman produk](https://krgbot.com/intl/id/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_id) · [@KRGBOT](https://t.me/KRGBOT) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
+[Halaman produk](https://krgbot.com/intl/id/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_id) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
 
 ## Fitur
 

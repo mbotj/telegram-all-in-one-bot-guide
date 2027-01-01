@@ -4,7 +4,7 @@
 
 Quản lý hỗ trợ, kế toán, rút thưởng miễn phí, kênh và hoạt động trong một bot trên Telegram và web. Truy cập phụ thuộc vào các mô-đun được kích hoạt và quyền của thành viên.
 
-[Trang sản phẩm](https://krgbot.com/intl/vi/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_vi) · [@KRGBOT](https://t.me/KRGBOT) · [Tất cả bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/vi.md)
+[Trang sản phẩm](https://krgbot.com/intl/vi/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_vi) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tất cả bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/vi.md)
 
 ## Tính năng
 

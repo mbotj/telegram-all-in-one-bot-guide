@@ -4,7 +4,7 @@
 
 एक बॉट में Telegram और वेब पर समर्थन, लेखा-जोखा, मुफ्त पुरस्कार ड्रा, चैनल और संचालन का प्रबंधन करें। आप किन सुविधाओं का उपयोग कर सकते हैं, यह चालू मॉड्यूल और आपकी अनुमतियों पर निर्भर है।
 
-[उत्पाद पृष्ठ](https://krgbot.com/intl/hi/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_hi) · [@KRGBOT](https://t.me/KRGBOT) · [सभी बॉट](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/hi.md)
+[उत्पाद पृष्ठ](https://krgbot.com/intl/hi/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_hi) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [सभी बॉट](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/hi.md)
 
 ## सुविधाएँ
 

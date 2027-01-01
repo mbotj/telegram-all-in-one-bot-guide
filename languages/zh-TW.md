@@ -4,7 +4,7 @@
 
 將客戶服務、團隊記帳、免費抽獎、頻道與運營工具集中在一個機器人中，透過 Telegram 和專屬 Web 工作臺管理日常業務；各模組按實際啟用狀態與成員權限使用。
 
-[產品網頁](https://krgbot.com/intl/zh-TW/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_zh-TW) · [@KRGBOT](https://t.me/KRGBOT) · [機器人總覽](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-TW.md)
+[產品網頁](https://krgbot.com/intl/zh-TW/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=support_zh-TW) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [機器人總覽](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-TW.md)
 
 ## 功能介紹
 
